@@ -1,15 +1,62 @@
-- repo: nix_stable_24_05
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: dokuwiki
+  binnames:
+    - dokuwiki
+    - dokuwiki-farm
   visiblename: dokuwiki
   version: 2024-02-06b
-  origversion: null
+  origversion: 2024-02-06b+dfsg-9
   status: outdated
-  summary: Simple to use and highly versatile Open Source wiki software that doesn't require a database
   maintainers:
-    - b1000101@pm.me
-    - nixpkgs@e1mo.de
+    - daniel@debian.org
+    - abe@debian.org
+  categories:
+    - web
+- repo: raspbian_stable
+  subrepo: main
+  srcname: dokuwiki
+  binnames:
+    - dokuwiki
+    - dokuwiki-farm
+  visiblename: dokuwiki
+  version: 2024-02-06b
+  origversion: 2024-02-06b+dfsg-9
+  status: outdated
+  maintainers:
+    - daniel@debian.org
+    - abe@debian.org
+  categories:
+    - web
+- repo: raspbian_testing
+  subrepo: main
+  srcname: dokuwiki
+  binnames:
+    - dokuwiki
+    - dokuwiki-farm
+  visiblename: dokuwiki
+  version: 2026-07-14.c
+  origversion: 2026-07-14.c+dfsg-3
+  status: outdated
+  maintainers:
+    - daniel@debian.org
+  categories:
+    - web
+- repo: fedora_44
+  subrepo: release
+  srcname: dokuwiki
+  binnames:
+    - dokuwiki
+    - dokuwiki-selinux
+  visiblename: dokuwiki
+  version: 20250514b
+  origversion: 20250514b-4.fc44
+  status: incorrect
+  summary: Standards compliant simple to use wiki
   licenses:
-    - GPL-2.0
+    - GPL-2.0-only
+  categories:
+    - Unspecified
 - repo: arch
   subrepo: extra
   srcname: dokuwiki
@@ -62,6 +109,12 @@
     - daniel@debian.org
   categories:
     - web
+- repo: pld
+  srcname: dokuwiki
+  visiblename: dokuwiki
+  version: 20260714c
+  origversion: 20260714c-1
+  status: incorrect
 - repo: debian_unstable
   subrepo: sid/main
   srcname: dokuwiki
@@ -105,21 +158,6 @@
     - daniel@debian.org
   categories:
     - web
-- repo: fedora_39
-  subrepo: release
-  srcname: dokuwiki
-  binnames:
-    - dokuwiki
-    - dokuwiki-selinux
-  visiblename: dokuwiki
-  version: 20230404a
-  origversion: 20230404a-2.fc39
-  status: incorrect
-  summary: Standards compliant simple to use wiki
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: dokuwiki
@@ -204,21 +242,6 @@
   visiblename: dokuwiki
   version: 20250514b
   origversion: 20250514b-9.fc44
-  status: incorrect
-  summary: Standards compliant simple to use wiki
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - Unspecified
-- repo: fedora_44
-  subrepo: release
-  srcname: dokuwiki
-  binnames:
-    - dokuwiki
-    - dokuwiki-selinux
-  visiblename: dokuwiki
-  version: 20250514b
-  origversion: 20250514b-4.fc44
   status: incorrect
   summary: Standards compliant simple to use wiki
   licenses:
@@ -456,6 +479,18 @@
   summary: Simple to use and highly versatile Open Source wiki software
   licenses:
     - GPL
+- repo: nix_stable_24_05
+  srcname: dokuwiki
+  visiblename: dokuwiki
+  version: 2024-02-06b
+  origversion: null
+  status: outdated
+  summary: Simple to use and highly versatile Open Source wiki software that doesn't require a database
+  maintainers:
+    - b1000101@pm.me
+    - nixpkgs@e1mo.de
+  licenses:
+    - GPL-2.0
 - repo: nix_stable_24_11
   srcname: dokuwiki
   visiblename: dokuwiki
@@ -492,6 +527,18 @@
     - nixpkgs@e1mo.de
   licenses:
     - GPL-2.0-only
+- repo: nix_stable_26_11
+  srcname: dokuwiki
+  visiblename: dokuwiki
+  version: 2026-07-14c
+  origversion: null
+  status: newest
+  summary: Simple to use and highly versatile Open Source wiki software that doesn't require a database
+  maintainers:
+    - b1000101@pm.me
+    - nixpkgs@e1mo.de
+  licenses:
+    - GPL-2.0-only
 - repo: nix_unstable
   srcname: dokuwiki
   visiblename: dokuwiki
@@ -516,17 +563,6 @@
     - ports@openbsd.org
   categories:
     - www
-- repo: parabola
-  subrepo: extra
-  srcname: dokuwiki
-  binname: dokuwiki
-  visiblename: dokuwiki
-  version: 20260714_c
-  origversion: 20260714_c-1
-  status: incorrect
-  summary: Simple to use and highly versatile Open Source wiki software
-  licenses:
-    - GPL
 - repo: parrot
   subrepo: parrot/main
   srcname: dokuwiki
@@ -555,56 +591,6 @@
   maintainers:
     - daniel@debian.org
     - abe@debian.org
-  categories:
-    - web
-- repo: pld
-  srcname: dokuwiki
-  visiblename: dokuwiki
-  version: 20260714c
-  origversion: 20260714c-1
-  status: incorrect
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: dokuwiki
-  binnames:
-    - dokuwiki
-    - dokuwiki-farm
-  visiblename: dokuwiki
-  version: 2024-02-06b
-  origversion: 2024-02-06b+dfsg-9
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-    - abe@debian.org
-  categories:
-    - web
-- repo: raspbian_stable
-  subrepo: main
-  srcname: dokuwiki
-  binnames:
-    - dokuwiki
-    - dokuwiki-farm
-  visiblename: dokuwiki
-  version: 2024-02-06b
-  origversion: 2024-02-06b+dfsg-9
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-    - abe@debian.org
-  categories:
-    - web
-- repo: raspbian_testing
-  subrepo: main
-  srcname: dokuwiki
-  binnames:
-    - dokuwiki
-    - dokuwiki-farm
-  visiblename: dokuwiki
-  version: 2026-07-14.c
-  origversion: 2026-07-14.c+dfsg-3
-  status: outdated
-  maintainers:
-    - daniel@debian.org
   categories:
     - web
 - repo: rosa_2019_1
@@ -730,8 +716,8 @@
   licenses:
     - GNU General Public License
     - GNU General Public License, version 2.0
-- repo: pardus_21
-  subrepo: main
+- repo: pureos_byzantium
+  subrepo: byzantium/main
   srcname: dokuwiki
   binnames:
     - dokuwiki
@@ -742,6 +728,22 @@
   maintainers:
     - tanguy+debian@ortolo.eu
     - tanguy@ortolo.eu
+  categories:
+    - web
+  vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: dokuwiki
+  binnames:
+    - dokuwiki
+  visiblename: dokuwiki
+  version: 0.0.20220731.a
+  origversion: 0.0.20220731.a-2
+  status: outdated
+  maintainers:
+    - team+dokuwiki@tracker.debian.org
+    - abe@debian.org
+    - gladk@debian.org
   categories:
     - web
   vulnerable: true
@@ -804,8 +806,8 @@
   licenses:
     - GPL-2.0-only
   vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
+- repo: pardus_21
+  subrepo: main
   srcname: dokuwiki
   binnames:
     - dokuwiki
@@ -819,21 +821,35 @@
   categories:
     - web
   vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
+- repo: slitaz_i486
   srcname: dokuwiki
-  binnames:
-    - dokuwiki
+  binname: dokuwiki
   visiblename: dokuwiki
-  version: 0.0.20220731.a
-  origversion: 0.0.20220731.a-2
+  version: "2020-07-29"
+  origversion: null
   status: outdated
+  summary: DokuWiki is a simple to use Wiki aimed at the documentation needs of a smail company.
   maintainers:
-    - team+dokuwiki@tracker.debian.org
-    - abe@debian.org
-    - gladk@debian.org
+    - slaxemulator@gmail.com
+  licenses:
+    - GPL2
   categories:
-    - web
+    - development
+  vulnerable: true
+- repo: slitaz_x86_64
+  srcname: dokuwiki
+  binname: dokuwiki
+  visiblename: dokuwiki
+  version: "2020-07-29"
+  origversion: null
+  status: outdated
+  summary: DokuWiki is a simple to use Wiki aimed at the documentation needs of a smail company.
+  maintainers:
+    - slaxemulator@gmail.com
+  licenses:
+    - GPL2
+  categories:
+    - development
   vulnerable: true
 - repo: ubuntu_14_04
   subrepo: trusty/universe
