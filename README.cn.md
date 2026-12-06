@@ -38,7 +38,7 @@ x install dokuwiki
 
 ## 流行度
 
-- **Star**: 4,755 · **Fork**: 923 · **开放 issue**: 1,813 · **贡献者**: 604
+- **Star**: 4,757 · **Fork**: 923 · **开放 issue**: 1,813 · **贡献者**: 604
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install dokuwiki
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 15 | 2 | 4 | 5 | 51 |
-| last60d | 2026-10-06 | 0 | 17 | 5 | 8 | 8 | 52 |
-| 90d | 2026-09-06 | 0 | 29 | 5 | 12 | 11 | 64 |
-| last180d | 2026-06-08 | 4 | 73 | 6 | 41 | 23 | 223 |
-| 360d | 2025-12-10 | 4 | 128 | 8 | 58 | 29 | 491 |
-| last720d | 2024-12-15 | 7 | 215 | 12 | 125 | 39 | 753 |
+| 30d | 2026-11-06 | 0 | 15 | 2 | 4 | 4 | 26 |
+| last60d | 2026-10-07 | 0 | 17 | 5 | 8 | 8 | 52 |
+| 90d | 2026-09-07 | 0 | 29 | 5 | 12 | 11 | 62 |
+| last180d | 2026-06-09 | 4 | 73 | 6 | 41 | 23 | 218 |
+| 360d | 2025-12-11 | 4 | 128 | 8 | 58 | 29 | 491 |
+| last720d | 2024-12-16 | 7 | 215 | 12 | 125 | 39 | 753 |
 
 ## Release 资产
 
@@ -61,6 +61,21 @@ x install dokuwiki
 |------|-----:|----------|
 | [dokuwiki-2026-07-14c.tgz](https://github.com/dokuwiki/dokuwiki/releases/download/release-2026-07-14c/dokuwiki-2026-07-14c.tgz) | 4.0 MiB | `native/unknown` |
 | [dokuwiki-2026-07-14c.zip](https://github.com/dokuwiki/dokuwiki/releases/download/release-2026-07-14c/dokuwiki-2026-07-14c.zip) | 6.1 MiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/dokuwiki) 上共有 **69** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**36** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2026-07-14.c` | ⚠️ outdated |
+| Debian 14 | `2026-07-14.c` | ⚠️ outdated |
+| Debian 13 | `2024-02-06b` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2025-05-14.b` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.0.20220731.a` | ⚠️ outdated |
+| Arch | `20260714_c` | incorrect |
+| Fedora rawhide | `20260714c` | incorrect |
+| Nix unstable | `2026-07-14c` | ✅ latest |
 
 ## 改进这些数据
 
@@ -71,4 +86,4 @@ dokuwiki 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:48:25Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:12:47Z._

@@ -38,7 +38,7 @@ Total: **276,152** lines of code across **2510** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,755 · **Forks**: 923 · **Open issues**: 1,813 · **Contributors**: 604
+- **Stars**: 4,757 · **Forks**: 923 · **Open issues**: 1,813 · **Contributors**: 604
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **276,152** lines of code across **2510** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 15 | 2 | 4 | 5 | 51 |
-| last60d | 2026-10-06 | 0 | 17 | 5 | 8 | 8 | 52 |
-| 90d | 2026-09-06 | 0 | 29 | 5 | 12 | 11 | 64 |
-| last180d | 2026-06-08 | 4 | 73 | 6 | 41 | 23 | 223 |
-| 360d | 2025-12-10 | 4 | 128 | 8 | 58 | 29 | 491 |
-| last720d | 2024-12-15 | 7 | 215 | 12 | 125 | 39 | 753 |
+| 30d | 2026-11-06 | 0 | 15 | 2 | 4 | 4 | 26 |
+| last60d | 2026-10-07 | 0 | 17 | 5 | 8 | 8 | 52 |
+| 90d | 2026-09-07 | 0 | 29 | 5 | 12 | 11 | 62 |
+| last180d | 2026-06-09 | 4 | 73 | 6 | 41 | 23 | 218 |
+| 360d | 2025-12-11 | 4 | 128 | 8 | 58 | 29 | 491 |
+| last720d | 2024-12-16 | 7 | 215 | 12 | 125 | 39 | 753 |
 
 ## Release assets
 
@@ -61,6 +61,21 @@ Total: **276,152** lines of code across **2510** files in the top 5 languages.
 |-------|-----:|--------|
 | [dokuwiki-2026-07-14c.tgz](https://github.com/dokuwiki/dokuwiki/releases/download/release-2026-07-14c/dokuwiki-2026-07-14c.tgz) | 4.0 MiB | `native/unknown` |
 | [dokuwiki-2026-07-14c.zip](https://github.com/dokuwiki/dokuwiki/releases/download/release-2026-07-14c/dokuwiki-2026-07-14c.zip) | 6.1 MiB | `other` |
+
+## Distribution status
+
+Reported by **69** distros on [repology.org](https://repology.org/project/dokuwiki). **4** are ✅ on the latest upstream release, **36** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2026-07-14.c` | ⚠️ outdated |
+| Debian 14 | `2026-07-14.c` | ⚠️ outdated |
+| Debian 13 | `2024-02-06b` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2025-05-14.b` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.0.20220731.a` | ⚠️ outdated |
+| Arch | `20260714_c` | incorrect |
+| Fedora rawhide | `20260714c` | incorrect |
+| Nix unstable | `2026-07-14c` | ✅ latest |
 
 ## Improve this data
 
@@ -71,4 +86,4 @@ Install metadata for dokuwiki lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:48:25Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:12:46Z._
