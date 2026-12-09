@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 4168460,
       "digest": "sha256:7fcbffd115f53155525f243e591b492198df47c7244fc67a47cbe767e4a608b1",
-      "download_count": 11,
+      "download_count": 89,
       "created_at": "2026-12-08T10:04:12Z",
       "updated_at": "2026-12-08T10:04:13Z",
       "browser_download_url": "https://github.com/dokuwiki/dokuwiki/releases/download/release-2026-07-14d/dokuwiki-2026-07-14d.tgz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 6433669,
       "digest": "sha256:1bc11d4f76bd5c25ec08661a174e884361894ba7e19eb56fcc0fd5a4a7fa1a75",
-      "download_count": 4,
+      "download_count": 21,
       "created_at": "2026-12-08T10:04:12Z",
       "updated_at": "2026-12-08T10:04:13Z",
       "browser_download_url": "https://github.com/dokuwiki/dokuwiki/releases/download/release-2026-07-14d/dokuwiki-2026-07-14d.zip"
@@ -114,13 +114,13 @@
   "body": null,
   "reactions": {
     "url": "https://api.github.com/repos/dokuwiki/dokuwiki/releases/473535282/reactions",
-    "total_count": 1,
-    "+1": 1,
+    "total_count": 3,
+    "+1": 2,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
-    "heart": 0,
+    "heart": 1,
     "rocket": 0,
     "eyes": 0
   }
