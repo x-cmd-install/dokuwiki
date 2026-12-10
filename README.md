@@ -48,12 +48,12 @@ Total: **276,146** lines of code across **2510** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 14 | 3 | 4 | 4 | 27 |
-| last60d | 2026-10-10 | 1 | 16 | 6 | 9 | 8 | 53 |
-| 90d | 2026-09-10 | 1 | 28 | 6 | 11 | 11 | 63 |
-| last180d | 2026-06-12 | 5 | 72 | 7 | 42 | 23 | 219 |
-| 360d | 2025-12-14 | 5 | 128 | 9 | 59 | 28 | 492 |
-| last720d | 2024-12-19 | 8 | 213 | 13 | 124 | 39 | 744 |
+| 30d | 2026-11-10 | 1 | 14 | 3 | 4 | 4 | 27 |
+| last60d | 2026-10-11 | 1 | 16 | 6 | 9 | 8 | 53 |
+| 90d | 2026-09-11 | 1 | 28 | 6 | 11 | 10 | 63 |
+| last180d | 2026-06-13 | 5 | 71 | 7 | 42 | 23 | 219 |
+| 360d | 2025-12-15 | 5 | 128 | 9 | 59 | 28 | 492 |
+| last720d | 2024-12-20 | 8 | 213 | 13 | 124 | 39 | 744 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for dokuwiki lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:14:52Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:54:16Z._
