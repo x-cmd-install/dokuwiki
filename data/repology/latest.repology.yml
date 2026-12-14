@@ -1,69 +1,10 @@
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: dokuwiki
-  binnames:
-    - dokuwiki
-    - dokuwiki-farm
-  visiblename: dokuwiki
-  version: 2024-02-06b
-  origversion: 2024-02-06b+dfsg-9
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-    - abe@debian.org
-  categories:
-    - web
-- repo: raspbian_stable
-  subrepo: main
-  srcname: dokuwiki
-  binnames:
-    - dokuwiki
-    - dokuwiki-farm
-  visiblename: dokuwiki
-  version: 2024-02-06b
-  origversion: 2024-02-06b+dfsg-9
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-    - abe@debian.org
-  categories:
-    - web
-- repo: raspbian_testing
-  subrepo: main
-  srcname: dokuwiki
-  binnames:
-    - dokuwiki
-    - dokuwiki-farm
-  visiblename: dokuwiki
-  version: 2026-07-14.c
-  origversion: 2026-07-14.c+dfsg-3
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-  categories:
-    - web
-- repo: fedora_44
-  subrepo: release
-  srcname: dokuwiki
-  binnames:
-    - dokuwiki
-    - dokuwiki-selinux
-  visiblename: dokuwiki
-  version: 20250514b
-  origversion: 20250514b-4.fc44
-  status: incorrect
-  summary: Standards compliant simple to use wiki
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - Unspecified
 - repo: arch
   subrepo: extra
   srcname: dokuwiki
   binname: dokuwiki
   visiblename: dokuwiki
-  version: 20260714_c
-  origversion: 20260714_c-1
+  version: 20260714_d
+  origversion: 20260714_d-1
   status: incorrect
   summary: Simple to use and highly versatile Open Source wiki software
   licenses:
@@ -109,12 +50,6 @@
     - daniel@debian.org
   categories:
     - web
-- repo: pld
-  srcname: dokuwiki
-  visiblename: dokuwiki
-  version: 20260714c
-  origversion: 20260714c-1
-  status: incorrect
 - repo: debian_unstable
   subrepo: sid/main
   srcname: dokuwiki
@@ -122,8 +57,8 @@
     - dokuwiki
     - dokuwiki-farm
   visiblename: dokuwiki
-  version: 2026-07-14.c
-  origversion: 2026-07-14.c+dfsg-3
+  version: 2026-07-14.d
+  origversion: 2026-07-14.d+dfsg-1
   status: outdated
   maintainers:
     - daniel@debian.org
@@ -151,8 +86,8 @@
     - dokuwiki
     - dokuwiki-farm
   visiblename: dokuwiki
-  version: 2026-07-14.c
-  origversion: 2026-07-14.c+dfsg-3
+  version: 2026-07-14.d
+  origversion: 2026-07-14.d+dfsg-1
   status: outdated
   maintainers:
     - daniel@debian.org
@@ -234,6 +169,21 @@
   categories:
     - Unspecified
 - repo: fedora_44
+  subrepo: release
+  srcname: dokuwiki
+  binnames:
+    - dokuwiki
+    - dokuwiki-selinux
+  visiblename: dokuwiki
+  version: 20250514b
+  origversion: 20250514b-4.fc44
+  status: incorrect
+  summary: Standards compliant simple to use wiki
+  licenses:
+    - GPL-2.0-only
+  categories:
+    - Unspecified
+- repo: fedora_44
   subrepo: updates
   srcname: dokuwiki
   binnames:
@@ -270,8 +220,8 @@
     - dokuwiki
     - dokuwiki-selinux
   visiblename: dokuwiki
-  version: 20260714c
-  origversion: 20260714c-1.fc46
+  version: 20260714d
+  origversion: 20260714d-1.fc46
   status: incorrect
   summary: Standards compliant simple to use wiki
   licenses:
@@ -341,6 +291,19 @@
 - repo: gentoo
   srcname: www-apps/dokuwiki
   visiblename: www-apps/dokuwiki
+  version: 20260714d
+  origversion: null
+  status: incorrect
+  summary: DokuWiki is a simple to use Wiki aimed at a small company's documentation needs
+  maintainers:
+    - web-apps@gentoo.org
+  licenses:
+    - GPL-2
+  categories:
+    - www-apps
+- repo: gentoo
+  srcname: www-apps/dokuwiki
+  visiblename: www-apps/dokuwiki
   version: 20260714c
   origversion: 20260714c-r1
   status: incorrect
@@ -382,6 +345,19 @@
   srcname: www-apps/dokuwiki
   visiblename: www-apps/dokuwiki
   version: 20240206b
+  origversion: null
+  status: incorrect
+  summary: DokuWiki is a simple to use Wiki aimed at a small company's documentation needs
+  maintainers:
+    - web-apps@gentoo.org
+  licenses:
+    - GPL-2
+  categories:
+    - www-apps
+- repo: liguros_develop
+  srcname: www-apps/dokuwiki
+  visiblename: www-apps/dokuwiki
+  version: 20260714d
   origversion: null
   status: incorrect
   summary: DokuWiki is a simple to use Wiki aimed at a small company's documentation needs
@@ -473,8 +449,8 @@
   srcname: dokuwiki
   binname: dokuwiki
   visiblename: dokuwiki
-  version: 20260714_c
-  origversion: 20260714_c-1
+  version: 20260714_d
+  origversion: 20260714_d-1
   status: incorrect
   summary: Simple to use and highly versatile Open Source wiki software
   licenses:
@@ -547,7 +523,7 @@
   status: newest
   summary: Simple to use and highly versatile Open Source wiki software that doesn't require a database
   maintainers:
-    - b1000101@pm.me
+    - euai@euoi.eu
     - nixpkgs@e1mo.de
   licenses:
     - GPL-2.0-only
@@ -591,6 +567,56 @@
   maintainers:
     - daniel@debian.org
     - abe@debian.org
+  categories:
+    - web
+- repo: pld
+  srcname: dokuwiki
+  visiblename: dokuwiki
+  version: 20260714c
+  origversion: 20260714c-1
+  status: incorrect
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: dokuwiki
+  binnames:
+    - dokuwiki
+    - dokuwiki-farm
+  visiblename: dokuwiki
+  version: 2024-02-06b
+  origversion: 2024-02-06b+dfsg-9
+  status: outdated
+  maintainers:
+    - daniel@debian.org
+    - abe@debian.org
+  categories:
+    - web
+- repo: raspbian_stable
+  subrepo: main
+  srcname: dokuwiki
+  binnames:
+    - dokuwiki
+    - dokuwiki-farm
+  visiblename: dokuwiki
+  version: 2024-02-06b
+  origversion: 2024-02-06b+dfsg-9
+  status: outdated
+  maintainers:
+    - daniel@debian.org
+    - abe@debian.org
+  categories:
+    - web
+- repo: raspbian_testing
+  subrepo: main
+  srcname: dokuwiki
+  binnames:
+    - dokuwiki
+    - dokuwiki-farm
+  visiblename: dokuwiki
+  version: 2026-07-14.c
+  origversion: 2026-07-14.c+dfsg-3
+  status: outdated
+  maintainers:
+    - daniel@debian.org
   categories:
     - web
 - repo: rosa_2019_1
@@ -699,8 +725,8 @@
     - dokuwiki
     - dokuwiki-farm
   visiblename: dokuwiki
-  version: 2026-07-14.c
-  origversion: 2026-07-14.c+dfsg-3
+  version: 2026-07-14.d
+  origversion: 2026-07-14.d+dfsg-1
   status: outdated
   maintainers:
     - daniel@debian.org
@@ -716,8 +742,8 @@
   licenses:
     - GNU General Public License
     - GNU General Public License, version 2.0
-- repo: pureos_byzantium
-  subrepo: byzantium/main
+- repo: devuan_4_0
+  subrepo: chimaera/main
   srcname: dokuwiki
   binnames:
     - dokuwiki
@@ -728,22 +754,6 @@
   maintainers:
     - tanguy+debian@ortolo.eu
     - tanguy@ortolo.eu
-  categories:
-    - web
-  vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: dokuwiki
-  binnames:
-    - dokuwiki
-  visiblename: dokuwiki
-  version: 0.0.20220731.a
-  origversion: 0.0.20220731.a-2
-  status: outdated
-  maintainers:
-    - team+dokuwiki@tracker.debian.org
-    - abe@debian.org
-    - gladk@debian.org
   categories:
     - web
   vulnerable: true
@@ -778,21 +788,6 @@
   categories:
     - web
   vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: dokuwiki
-  binnames:
-    - dokuwiki
-  visiblename: dokuwiki
-  version: 0.0.20180422.a
-  origversion: 0.0.20180422.a-2.1
-  status: outdated
-  maintainers:
-    - tanguy+debian@ortolo.eu
-    - tanguy@ortolo.eu
-  categories:
-    - web
-  vulnerable: true
 - repo: nix_stable_25_11
   srcname: dokuwiki
   visiblename: dokuwiki
@@ -818,6 +813,37 @@
   maintainers:
     - tanguy+debian@ortolo.eu
     - tanguy@ortolo.eu
+  categories:
+    - web
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: dokuwiki
+  binnames:
+    - dokuwiki
+  visiblename: dokuwiki
+  version: 0.0.20180422.a
+  origversion: 0.0.20180422.a-2.1
+  status: outdated
+  maintainers:
+    - tanguy+debian@ortolo.eu
+    - tanguy@ortolo.eu
+  categories:
+    - web
+  vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: dokuwiki
+  binnames:
+    - dokuwiki
+  visiblename: dokuwiki
+  version: 0.0.20220731.a
+  origversion: 0.0.20220731.a-2
+  status: outdated
+  maintainers:
+    - team+dokuwiki@tracker.debian.org
+    - abe@debian.org
+    - gladk@debian.org
   categories:
     - web
   vulnerable: true
