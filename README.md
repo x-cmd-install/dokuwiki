@@ -38,22 +38,22 @@ Total: **276,146** lines of code across **2510** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,763 · **Forks**: 927 · **Open issues**: 1,818 · **Contributors**: 604
+- **Stars**: 4,763 · **Forks**: 927 · **Open issues**: 1,819 · **Contributors**: 604
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 2214 · **Open PRs**: 83 · **Closed issues**: 1421 · **Open issues**: 397 · **Commits**: 13474
+- **Releases**: 13 · **Merged PRs**: 2214 · **Open PRs**: 83 · **Closed issues**: 1421 · **Open issues**: 398 · **Commits**: 13474
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 9 | 5 | 3 | 7 | 23 |
-| last60d | 2026-10-16 | 1 | 15 | 7 | 9 | 12 | 52 |
-| 90d | 2026-09-16 | 1 | 27 | 9 | 11 | 13 | 61 |
-| last180d | 2026-06-18 | 5 | 69 | 10 | 41 | 27 | 212 |
-| 360d | 2025-12-20 | 5 | 128 | 12 | 59 | 32 | 490 |
-| last720d | 2024-12-25 | 8 | 211 | 16 | 122 | 43 | 740 |
+| 30d | 2026-11-16 | 1 | 8 | 5 | 3 | 8 | 23 |
+| last60d | 2026-10-17 | 1 | 15 | 7 | 9 | 13 | 52 |
+| 90d | 2026-09-17 | 1 | 27 | 9 | 11 | 14 | 61 |
+| last180d | 2026-06-19 | 5 | 69 | 10 | 41 | 28 | 212 |
+| 360d | 2025-12-21 | 5 | 128 | 12 | 59 | 33 | 490 |
+| last720d | 2024-12-26 | 8 | 211 | 16 | 122 | 44 | 740 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for dokuwiki lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:46:29Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:04:29Z._
