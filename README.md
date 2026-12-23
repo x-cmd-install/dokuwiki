@@ -14,11 +14,11 @@ x install dokuwiki
 
 ## Code insight
 
-Total: **276,146** lines of code across **2510** files in the top 5 languages.
+Total: **276,191** lines of code across **2511** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Php | 261,139 | 93,488 | 29,895 | 2363 |
+| Php | 261,184 | 93,496 | 29,896 | 2364 |
 | JavaScript | 5,897 | 1,696 | 1,134 | 93 |
 | Css | 3,234 | 241 | 349 | 22 |
 | Less | 2,010 | 205 | 405 | 14 |
@@ -33,27 +33,27 @@ Total: **276,146** lines of code across **2510** files in the top 5 languages.
 ## Release
 
 - **Latest**: `release-2026-07-14d` (2026-12-08)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-23
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 4,772 · **Forks**: 928 · **Open issues**: 1,820 · **Contributors**: 604
+- **Stars**: 4,773 · **Forks**: 929 · **Open issues**: 1,820 · **Contributors**: 604
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 2214 · **Open PRs**: 87 · **Closed issues**: 1421 · **Open issues**: 399 · **Commits**: 13474
+- **Releases**: 13 · **Merged PRs**: 2215 · **Open PRs**: 87 · **Closed issues**: 1421 · **Open issues**: 399 · **Commits**: 13476
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 5 | 9 | 2 | 9 | 14 |
-| last60d | 2026-10-23 | 1 | 15 | 10 | 8 | 11 | 52 |
-| 90d | 2026-09-23 | 1 | 25 | 13 | 9 | 14 | 60 |
-| last180d | 2026-06-25 | 5 | 60 | 14 | 41 | 28 | 180 |
-| 360d | 2025-12-27 | 5 | 127 | 16 | 59 | 34 | 490 |
-| last720d | 2025-01-01 | 8 | 211 | 20 | 122 | 45 | 739 |
+| 30d | 2026-11-23 | 1 | 3 | 9 | 2 | 9 | 15 |
+| last60d | 2026-10-24 | 1 | 16 | 10 | 8 | 11 | 53 |
+| 90d | 2026-09-24 | 1 | 26 | 13 | 9 | 14 | 61 |
+| last180d | 2026-06-26 | 5 | 59 | 14 | 41 | 28 | 181 |
+| 360d | 2025-12-28 | 5 | 128 | 16 | 58 | 33 | 491 |
+| last720d | 2025-01-02 | 8 | 212 | 20 | 122 | 45 | 741 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for dokuwiki lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:18:03Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:02:23Z._
