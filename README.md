@@ -14,11 +14,11 @@ x install dokuwiki
 
 ## Code insight
 
-Total: **276,191** lines of code across **2511** files in the top 5 languages.
+Total: **276,267** lines of code across **2512** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Php | 261,184 | 93,496 | 29,896 | 2364 |
+| Php | 261,260 | 93,512 | 29,906 | 2365 |
 | JavaScript | 5,897 | 1,696 | 1,134 | 93 |
 | Css | 3,234 | 241 | 349 | 22 |
 | Less | 2,010 | 205 | 405 | 14 |
@@ -38,22 +38,22 @@ Total: **276,191** lines of code across **2511** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,773 · **Forks**: 929 · **Open issues**: 1,820 · **Contributors**: 604
+- **Stars**: 4,773 · **Forks**: 929 · **Open issues**: 1,821 · **Contributors**: 605
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 2215 · **Open PRs**: 87 · **Closed issues**: 1421 · **Open issues**: 399 · **Commits**: 13476
+- **Releases**: 13 · **Merged PRs**: 2219 · **Open PRs**: 85 · **Closed issues**: 1424 · **Open issues**: 397 · **Commits**: 13484
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 3 | 9 | 2 | 9 | 15 |
-| last60d | 2026-10-24 | 1 | 16 | 10 | 8 | 11 | 53 |
-| 90d | 2026-09-24 | 1 | 26 | 13 | 9 | 14 | 61 |
-| last180d | 2026-06-26 | 5 | 59 | 14 | 41 | 28 | 181 |
-| 360d | 2025-12-28 | 5 | 128 | 16 | 58 | 33 | 491 |
-| last720d | 2025-01-02 | 8 | 212 | 20 | 122 | 45 | 741 |
+| 30d | 2026-11-24 | 1 | 7 | 7 | 5 | 7 | 23 |
+| last60d | 2026-10-25 | 1 | 20 | 8 | 11 | 9 | 61 |
+| 90d | 2026-09-25 | 1 | 30 | 11 | 12 | 12 | 69 |
+| last180d | 2026-06-27 | 5 | 63 | 12 | 44 | 26 | 189 |
+| 360d | 2025-12-29 | 5 | 132 | 14 | 61 | 31 | 499 |
+| last720d | 2025-01-03 | 8 | 216 | 18 | 125 | 43 | 749 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for dokuwiki lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:02:23Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:53:41Z._
